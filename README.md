@@ -1,0 +1,1 @@
+# Application-of-the-analysis-of-oscillations-of-a-mathematical-pendulum
