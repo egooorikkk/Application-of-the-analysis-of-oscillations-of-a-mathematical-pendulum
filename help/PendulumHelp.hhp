@@ -1,0 +1,32 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=PendulumHelp.chm
+Contents file=PendulumHelp.hhc
+Default topic=index.html
+Display compile progress=Yes
+Language=0x419 Русский (Россия)
+
+
+[FILES]
+buttons.html
+index.html
+inputs.html
+interface.html
+menu.html
+
+[ALIAS]
+IDH_MAIN=index.html
+IDH_INTERFACE=interface.html
+IDH_INPUTS=inputs.html
+IDH_BUTTONS=buttons.html
+IDH_MENU=menu.html
+
+[MAP]
+#define IDH_MAIN 100
+#define IDH_INTERFACE 101
+#define IDH_INPUTS 102
+#define IDH_BUTTONS 103
+#define IDH_MENU 104
+
+[INFOTYPES]
+
